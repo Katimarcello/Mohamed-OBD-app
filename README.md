@@ -5,3 +5,7 @@
 https://github.com/Katimarcello/Mohamed-OBD-app/raw/main/Mohamed.apk
 
 تم تصميم التطبيق بواسطة : الجوزي عبد الجبار
+
+فاحص البلوتوث (للتأكد أن الشاشة تتكلم مع قطعة OBD):
+
+https://github.com/Katimarcello/Mohamed-OBD-app/raw/main/BtScan.apk
